@@ -1,0 +1,40 @@
+# Environment & Secrets
+.env
+.env.local
+*.key
+*.pem
+
+# Large Raw Datasets (kept locally, not tracked in Git)
+Dataset/*.csv
+Dataset/*.parquet
+Dataset/*.zip
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.egg-info/
+dist/
+build/
+
+# dbt
+dbt_project/target/
+dbt_project/dbt_packages/
+dbt_project/logs/
+
+# Airflow local logs
+airflow/logs/
+airflow/webserver_config.py
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
